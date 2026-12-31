@@ -1,0 +1,64 @@
+{
+  "id": "cunzai_deyishu",
+  "title": "存在的艺术",
+  "author": "艾里希·弗洛姆",
+  "category": "psyche",
+  "audio_dir": "cunzai_deyishu",
+  "repo": "wilson2000go/cunzai-deyishu-audiobook",
+  "tracks": [
+    {
+      "index": 1,
+      "title": "编者前言与第一章_存在的艺术",
+      "file": "audio/cunzai_deyishu/01_编者前言与第一章_存在的艺术.mp3",
+      "duration": 1509
+    },
+    {
+      "index": 2,
+      "title": "第二章_路途上的四大障碍_华而不实_八卦闲聊_不劳可获_抗拒专制",
+      "file": "audio/cunzai_deyishu/02_第二章_路途上的四大障碍_华而不实_八卦闲聊_不劳可获_抗拒专制.mp3",
+      "duration": 1464
+    },
+    {
+      "index": 3,
+      "title": "第三章上_不渝与清醒",
+      "file": "audio/cunzai_deyishu/03_第三章上_不渝与清醒.mp3",
+      "duration": 1179
+    },
+    {
+      "index": 4,
+      "title": "第三章下_觉悟专注与思定",
+      "file": "audio/cunzai_deyishu/04_第三章下_觉悟专注与思定.mp3",
+      "duration": 1647
+    },
+    {
+      "index": 5,
+      "title": "第四章上_精神分析与自我意识_自我分析",
+      "file": "audio/cunzai_deyishu/05_第四章上_精神分析与自我意识_自我分析.mp3",
+      "duration": 1619
+    },
+    {
+      "index": 6,
+      "title": "第四章下_自我分析的方法",
+      "file": "audio/cunzai_deyishu/06_第四章下_自我分析的方法.mp3",
+      "duration": 1572
+    },
+    {
+      "index": 7,
+      "title": "第五章上_论占有的文化",
+      "file": "audio/cunzai_deyishu/07_第五章上_论占有的文化.mp3",
+      "duration": 1276
+    },
+    {
+      "index": 8,
+      "title": "第五章下_占有哲学与占有心理学",
+      "file": "audio/cunzai_deyishu/08_第五章下_占有哲学与占有心理学.mp3",
+      "duration": 1822
+    },
+    {
+      "index": 9,
+      "title": "终章_从占有到幸福",
+      "file": "audio/cunzai_deyishu/09_终章_从占有到幸福.mp3",
+      "duration": 1036
+    }
+  ]
+}
